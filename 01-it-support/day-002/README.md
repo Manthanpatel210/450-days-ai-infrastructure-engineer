@@ -1,7 +1,7 @@
 # Day 002 — Linux Terminal and File-System Navigation
 
 **Roadmap day:** 2 of 450  
-**Date:** Wednesday, 2 December 2026  
+**Scheduled date:** Tuesday, 1 December 2026  
 **Phase:** 01 — IT Support  
 **Study time:** 210 minutes (3 hours 30 minutes)
 
