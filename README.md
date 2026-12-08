@@ -66,10 +66,18 @@ IT Support → Linux / Cloud Support → Cloud Engineering → DevOps → Platfo
 
 This is a learning roadmap and engineering work log, not a claim of completed professional experience or certifications.
 
-## Monthly achievement badges
+## Monthly evidence and achievements
 
-This 450-day roadmap has its own monthly review, separate from the IT Support portfolio and the AI Infrastructure professional portfolio.
+This repository records progress through the 450-day learning plan. Monthly reviews cover only work documented in this roadmap: completed study days, practical labs, weekly assessments, troubleshooting and interview practice.
 
-[![December 2026 — Roadmap Foundations Builder](ACHIEVEMENTS/december-2026.svg)](ACHIEVEMENTS/README.md)
+- Planned topics are not counted as completed.
+- Daily study time remains capped at 210 minutes.
+- Lab issues count as resolved only after validation.
+- Easy / Medium / Hard labels describe the complexity of documented engineering problems; they are not coding-platform percentiles.
+- A monthly badge is awarded only after evidence is reviewed. No badge is automatic.
 
-[View the evidence and monthly badge criteria](ACHIEVEMENTS/README.md). This interim award recognises documented Week 1 roadmap work, not professional experience or mastery of all roadmap technologies.
+[View monthly evidence and review criteria](ACHIEVEMENTS/README.md) · [GitHub profile](https://github.com/Manthanpatel210)
+
+---
+
+*This repository is a learning roadmap and work log, not a claim of professional experience, mastery of every listed technology or earned certifications.*
