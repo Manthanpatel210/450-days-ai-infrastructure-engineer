@@ -65,3 +65,11 @@ IT Support → Linux / Cloud Support → Cloud Engineering → DevOps → Platfo
 ---
 
 This is a learning roadmap and engineering work log, not a claim of completed professional experience or certifications.
+
+## Monthly achievement badges
+
+This 450-day roadmap has its own monthly review, separate from the IT Support portfolio and the AI Infrastructure professional portfolio.
+
+[![December 2026 — Roadmap Foundations Builder](ACHIEVEMENTS/december-2026.svg)](ACHIEVEMENTS/README.md)
+
+[View the evidence and monthly badge criteria](ACHIEVEMENTS/README.md). This interim award recognises documented Week 1 roadmap work, not professional experience or mastery of all roadmap technologies.
